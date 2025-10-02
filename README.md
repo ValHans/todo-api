@@ -1,7 +1,7 @@
 # Todo API - Laravel
 
 API sederhana untuk mengelola **Todo List** dengan fitur:
-- CRUD Todo
+- Create Todo Object
 - Export data ke Excel (pakai `maatwebsite/excel`)
 - Statistik chart berdasarkan **status**, **priority**, dan **assignee**
 
@@ -83,8 +83,6 @@ Sebelum memulai, pastikan sudah terinstall:
 - `POST /api/todos` → Tambah Todo
 - `GET /api/todos` → Ambil semua Todo
 - `GET /api/todos/{id}` → Detail Todo
-- `PUT /api/todos/{id}` → Update Todo
-- `DELETE /api/todos/{id}` → Hapus Todo
 
 ### Export
 - `GET /api/todos/export` → Export semua Todo ke Excel
